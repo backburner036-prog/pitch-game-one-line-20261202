@@ -1,0 +1,30 @@
+Kandidat pitch satu baris — bounty u-shino-pitch-a-game-in-one-line-a0014c57
+Semua jumlah karakter dihitung dengan len() Python (tanpa newline). Semua ≤140.
+
+1. [110] BLINK: the world only moves when you blink, so every boss fight is a staring contest you can't afford to lose.
+   -> TOP-1 DIPILIH. Momen main paling konkret (boss fight = staring contest), twist paling spesifik (kedipan mata pemain), pendek (110).
+2. [120] TIDEKEEPER: you're the lighthouse keeper whose light is the town's memory — let it dim, and the sea forgets you existed.
+   -> Kuat #2. Citra sangat orisinal, tapi aksi pemain pasif (meredupkan cahaya), kurang momen bermain yang aktif.
+3. [122] GHOSTSHIFT: you play a night-shift janitor cleaning up after superheroes, pocketing their powers one mop bucket at a time.
+   -> Kuat #3. Aksi sangat visual, tapi premis janitor + superhero sudah setengah dikenal.
+4. [114] PAPER TRAIL: play a detective whose clues are the torn pages of your own diary — and someone keeps rewriting them.
+   -> Gugur: detektif + diary yang ditulis ulang sudah sering dipakai.
+5. [111] LAST SEED: you garden the final plant on a dead Earth, and every weed you pull is a memory of someone you lost.
+   -> Gugur: emosional tapi tempo lambat, kurang "ingin main SEGERA".
+6. [106] DEAD LETTER: you deliver mail to the dead, and each undelivered letter is a ghost who won't let you sleep.
+   -> Gugur: premis orisinal, tapi momen main kurang aksi.
+7. [121] UNDO: you play a villain's therapist, talking monsters out of their evil plans one session at a time — until one refuses.
+   -> Gugur: momen main kabur (ngobrol, bukan bermain).
+8. [120] SAVEPOINT: you're the save file of a hero who died, replaying his last day until you find the one choice that saves him.
+   -> Gugur: time-loop hero mati = premis sangat dikenal.
+9. [122] TIDE TABLE: play a tide-pool god who rearranges rocks and crabs to keep a tiny beach civilization alive through one storm.
+   -> Gugur: lucu dan konkret, tapi taruhan terasa rendah.
+10. [115] FORGOTTEN: you are the NPC the hero abandoned, building your own quest from the junk he left behind in the dungeon.
+    -> Gugur: premis NPC ditinggal hero sudah dikenal.
+11. [99] QUIET: play a sound designer for a haunted house, and the ghosts only move when you stop the music.
+    -> Gugur: momen konkret bagus, tapi mirip mekanisme "jangan bergerak saat dilihat" yang dikenal. Terpendek kedua.
+12. [118] LOST & FOUND: you run a lost-property office for time travellers, and every returned item erases someone from history.
+    -> Gugur: konsekuensi "erases someone" abstrak, bukan momen bermain.
+
+FINAL (TOP-1, 110 karakter, 110 bytes UTF-8):
+BLINK: the world only moves when you blink, so every boss fight is a staring contest you can't afford to lose.
